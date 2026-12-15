@@ -67,7 +67,7 @@ export function RegisterPage() {
     <Shell title="Create your account" subtitle="Each member uses their own account.">
       <form noValidate onSubmit={f.handleSubmit(async (v) => {
         setErr('');
-        const { data, error } = await supabase.auth.signUp({ email: v.email, password: v.password, options: { data: { full_name: v.name }, emailRedirectTo: window.location.origin } });
+        const { data, error } = await supabase.auth.signUp({ email: v.email, password: v.password, options: { data: { full_name: v.name }, emailRedirectTo: 'https://roommate-app-eta.vercel.app' } });
         if (error) setErr(errorMessage(error)); else if (!data.session) setSent(true);
       })}>
         <Stack spacing={2}>
