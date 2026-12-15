@@ -1,0 +1,2 @@
+-- No demo data on purpose: rooms, members and money are created through the app.
+-- Built-in expense categories are installed by the first migration.
